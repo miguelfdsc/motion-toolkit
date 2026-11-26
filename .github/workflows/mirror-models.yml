@@ -31,9 +31,16 @@ jobs:
         run: |
           pip install -q "huggingface_hub>=0.24"
           python scripts/fetch_earshot_models.py hf
+          # Recent huggingface_hub keeps large weights in a shared store at the cache root (hf/blobs/xx/...),
+          # linked from each model folder, so the whole cache goes into one tar, symlinks kept.
+          for f in hf/models--laion--larger_clap_general/snapshots/*/model.safetensors \
+                   hf/models--MIT--ast-finetuned-audioset-10-10-0.4593/snapshots/*/model.safetensors; do
+            size=$(stat -Lc %s "$f"); echo "$f $size bytes"
+            [ "$size" -gt 300000000 ] || { echo "weights missing or too small: $f" >&2; exit 1; }
+          done
+          du -shL hf
           mkdir -p dist
-          tar -C hf -cf dist/earshot-clap-hf-cache.tar models--laion--larger_clap_general
-          tar -C hf -cf dist/earshot-ast-hf-cache.tar models--MIT--ast-finetuned-audioset-10-10-0.4593
+          tar -C hf -cf dist/earshot-hf-cache.tar .
 
       - name: Download CPU-only PyTorch wheels (Linux x86_64, Python 3.12 and 3.13)
         run: |
@@ -57,6 +64,10 @@ jobs:
       - name: Publish release
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
+            # the first run (25 Nov 2026) published per-model tars without the weights; remove them
+            for old in earshot-clap-hf-cache.tar earshot-ast-hf-cache.tar; do
+              gh release delete-asset "$TAG" "$old" -y 2>/dev/null || true
+            done
             gh release upload "$TAG" dist/* --clobber
           else
             gh release create "$TAG" dist/* --title "$TAG" --notes-file MODELS.md
