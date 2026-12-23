@@ -1,12 +1,15 @@
 # Encontrar e cortar palavras em filmagens
 
 **Quando usar:** é preciso encontrar uma palavra ou frase em vários clips e montá-la numa sequência.
+
 **Não usar:** para legendar um vídeo inteiro. Aí basta a transcrição.
+
+**Provado em:** Usado num reel de entrevistas (nov. 2026).
 
 ## Antes de começar
 - Palavra exata, formato, fps e duração máxima do vídeo.
 - Copiar os clips para a pasta do trabalho. Nunca editar nem mover os originais.
-- Fazer as contas: tempo do fecho com logo + número de clips × duração média. Dizer logo se não couber.
+- Fazer as contas: tempo do fecho com logo + número de clips × duração média. Dizer logo se não couber. *(por testar)*
 
 ## Passos
 1. **Extrair o áudio** de cada clip e normalizar o volume. Clips de câmaras diferentes podem ter 20 dB de diferença.
@@ -27,5 +30,9 @@
 
 ## Verificar
 - Voltar a transcrever **cada corte final**: tem de sair só a palavra pedida.
-- Ver o primeiro e o último frame de cada corte: sem piscar de olhos nem boca a meio, sempre que haja alternativa.
+- Ver o primeiro e o último frame de cada corte: sem piscar de olhos nem boca a meio, sempre que haja alternativa. *(por testar)*
 - Volume medido por clip. O Claude não ouve: o motion designer faz a escuta final.
+
+## Ver também
+- [estabilizar-e-igualar-cor.md](estabilizar-e-igualar-cor.md), para os acabamentos
+- Skill: huashu-motion, para compor música que acerte nos cortes

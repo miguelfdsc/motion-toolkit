@@ -78,9 +78,9 @@
       "fork": "miguelfdsc/threejs-skills",
       "upstream": "CloudAI-X/threejs-skills",
       "path": "skills/threejs-*/SKILL.md",
-      "commit": "0e181866f095b5f06d005133876e926515390d95",
-      "tested": "2026-11-25",
-      "use": "3D in the browser (13 skills: fundamentals, materials, lighting, animation, postprocessing...)"
+      "commit": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+      "tested": "2026-12-23",
+      "use": "3D in the browser, three.js r188 (18 skills: fundamentals, materials, lighting, animation, postprocessing, physics, exporters...)"
     },
     {
       "name": "earshot",

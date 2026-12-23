@@ -1,7 +1,10 @@
 # Declinar um master para outros formatos (After Effects)
 
 **Quando usar:** há um master aprovado e é preciso levá-lo a outro formato (9x16, 4x5, 16x9, mupi, LED).
+
 **Não usar:** se o master ainda não está aprovado. Cada alteração teria de ser repetida em todas as versões.
+
+**Provado em:** Usado em trabalhos reais: recorte, relayout proporcional e retalho multiformato (nov. e dez. 2026).
 
 ## Antes de começar
 - Lista de formatos com medidas exatas, fps, codec e duração de cada um.
@@ -53,3 +56,7 @@
 - Texto e logo dentro da zona segura, medidos em frames e não a olho.
 - Nada cortado nas entradas e saídas.
 - Tamanho real do ficheiro exportado (ffprobe), fps e duração.
+
+## Ver também
+- [checklist-creativex.md](checklist-creativex.md), se o cliente usar o CreativeX
+- [storyboard-para-ae.md](storyboard-para-ae.md), para preparar o master de raiz para declinações

@@ -1,7 +1,10 @@
 # Do storyboard a um projeto editável de After Effects
 
 **Quando usar:** o storyboard tem arte final em vetor (.ai, .svg) e o resultado deve ser um projeto que o motion designer continua a editar.
+
 **Não usar:** se o storyboard é só um esboço. Faltam os style frames, que são feitos pelo motion designer ou por um designer.
+
+**Provado em:** Usado num filme completo a partir de um storyboard vetorial (nov. 2026) e numa animação em loop a partir de SVG (dez. 2026).
 
 ## Antes de começar
 - Ficheiro vetorial, fontes instaladas, duração de cada segmento, formato e fps.
@@ -39,6 +42,11 @@ Depois de o motion designer começar a editar o projeto, **nunca reimportar por 
 
 ## Verificar
 - Cada frame do storyboard ao lado do frame renderizado no tempo correspondente.
-- Os 10 frames à volta de cada passagem de cena, um a um.
+- Os 10 frames à volta de cada passagem de cena, um a um. *(por testar)*
 - Fontes em falta ou substituídas.
 - O motion designer guarda o .aep. O Claude nunca o guarda.
+
+## Ver também
+- [caixa-3d-ae.md](caixa-3d-ae.md), se houver embalagens em 3D
+- [declinar-master.md](declinar-master.md), depois de aprovado
+- Skills: motion-design (easing) e rossark-motion-skill (movimento secundário)
