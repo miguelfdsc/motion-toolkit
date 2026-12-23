@@ -4,6 +4,7 @@ Support files for `motion-video-router`, a Claude skill that picks the route and
 
 - `skills.lock.json`: the external skills, each pinned to a fork and a tested commit.
 - `scripts/get_skill.sh`: clones a skill at its pinned commit, from the fork or, if it is missing, from the original.
+- `recipes/`: step-by-step techniques from real jobs (pt-PT): adapting a master to other formats, storyboard to After Effects, finding and cutting words in footage.
 - `MODELS.md`: open models mirrored as release files (earshot's listening models, CPU-only PyTorch).
 - `scripts/setup_earshot_listen.sh`: installs earshot with listening in a session that can't reach Hugging Face.
 - `.github/workflows/mirror-models.yml`: builds the model release (Actions → Mirror models → Run workflow).
