@@ -108,6 +108,31 @@
       "commit": "92780e7ab0cdfb557497a988089c47f46e8c7412",
       "tested": "2026-12-22",
       "use": "320 CC0 sound effects (WAV 48 kHz/24-bit) with sync points in sounds.json; a sound library, not a skill"
+    },
+    {
+      "name": "reel-teardown",
+      "fork": "miguelfdsc/reel-teardown",
+      "upstream": "krlaribi/reel-teardown",
+      "path": "skills/reel-teardown/SKILL.md",
+      "commit": "2459fb9374468b5ece92135b26268c5befd1280e",
+      "tested": "2026-12-28",
+      "use": "Explain why a short video works: hook, pacing, script, ending. Run scripts/reel_teardown.py from this repo instead of the skill's own script (see recipes/analisar-video.md)"
+    }
+  ],
+  "tools": [
+    {
+      "name": "claude-video-vision",
+      "upstream": "jordanrendric/claude-video-vision",
+      "version": "1.4.0",
+      "tested": "2026-12-28",
+      "use": "Claude Desktop extension, installed once per computer (extensions/). Watch only: do not update without testing"
+    },
+    {
+      "name": "whisper.cpp",
+      "upstream": "ggml-org/whisper.cpp",
+      "version": "v1.9.2",
+      "tested": "2026-12-28",
+      "use": "Local transcription for claude-video-vision on Windows (whisper-bin-x64.zip). Watch only: do not update without testing"
     }
   ]
 }
