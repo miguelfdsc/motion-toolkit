@@ -11,6 +11,7 @@ Técnicas tiradas de trabalhos reais, sem dados de clientes. O router abre a que
 | Estabilizar e igualar a cor entre clips | [estabilizar-e-igualar-cor.md](estabilizar-e-igualar-cor.md) | After Effects |
 | Animar embalagens de faces planas em 3D | [caixa-3d-ae.md](caixa-3d-ae.md) | After Effects |
 | Transformar linhas gráficas num produto | [linhas-para-produto-blender.md](linhas-para-produto-blender.md) | Blender |
+| Ver um vídeo longo, ou instalar o Claude Video Vision num PC | [instalar-video-vision.md](instalar-video-vision.md) | Extensão do Claude |
 
 ## Acrescentar ou corrigir
 - Uma receita por técnica, só depois de a técnica ter funcionado num trabalho.
